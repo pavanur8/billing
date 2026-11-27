@@ -105,6 +105,30 @@
     "resources": {
       "css": []
     },
+    "extends": {
+      "extensions": {
+        "sap.ui.controllerExtensions": {
+          "sap.suite.ui.generic.template.ListReport.view.ListReport": {
+            "controllerName": "com.billing.billing.ext.controller.ListReportExtension"
+          }
+        },
+        "sap.suite.ui.generic.template.ListReport.view.ListReport": {
+          "sap.ui.generic.app": {
+            "Billing": {
+              "EntitySet": "Billing",
+              "Actions": {
+                "AddBilling": {
+                  "id": "AddBillingButton",
+                  "text": "Add",
+                  "press": "onAddPress",
+                  "requiresSelection": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "routing": {
       "config": {},
       "routes": [],
